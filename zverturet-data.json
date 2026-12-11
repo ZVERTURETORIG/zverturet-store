@@ -1,0 +1,229 @@
+{
+  "staging_products": [
+    {
+      "id": "p1",
+      "name": "Кресло Forma",
+      "category": "Дом",
+      "price": 48900,
+      "tag": "Бестселлер",
+      "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=900&q=85",
+      "stock": 4
+    },
+    {
+      "id": "p2",
+      "name": "Настольная лампа No. 2",
+      "category": "Дом",
+      "price": 12900,
+      "oldPrice": 15900,
+      "tag": "−19%",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85",
+      "stock": 12
+    },
+    {
+      "id": "p3",
+      "name": "Сумка Every Day",
+      "category": "Аксессуары",
+      "price": 8900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+      "stock": 8
+    },
+    {
+      "id": "p4",
+      "name": "Кеды Mono",
+      "category": "Одежда",
+      "price": 11900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+      "stock": 7
+    },
+    {
+      "id": "p5",
+      "name": "Камера Compact",
+      "category": "Техника",
+      "price": 35900,
+      "oldPrice": 42900,
+      "tag": "−16%",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85",
+      "stock": 3
+    },
+    {
+      "id": "p6",
+      "name": "Бутылка Steel",
+      "category": "Аксессуары",
+      "price": 2400,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85",
+      "stock": 24
+    },
+    {
+      "id": "p7",
+      "name": "Наушники Studio",
+      "category": "Техника",
+      "price": 17900,
+      "oldPrice": 21900,
+      "tag": "−18%",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",
+      "stock": 6
+    },
+    {
+      "id": "p8",
+      "name": "Часы Line",
+      "category": "Аксессуары",
+      "price": 14900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+      "stock": 10
+    },
+    {
+      "id": "p9",
+      "name": "Ваза Form",
+      "category": "Дом",
+      "price": 3900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1580485978320-cc2bc7dcf569?auto=format&fit=crop&w=900&q=85",
+      "stock": 15
+    },
+    {
+      "id": "p10",
+      "name": "Рубашка Uniform",
+      "category": "Одежда",
+      "price": 7600,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85",
+      "stock": 9
+    },
+    {
+      "id": "p11",
+      "name": "Колонка Field",
+      "category": "Техника",
+      "price": 9900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85",
+      "stock": 5
+    },
+    {
+      "id": "p12",
+      "name": "Табурет H.1",
+      "category": "Дом",
+      "price": 8900,
+      "oldPrice": 10900,
+      "tag": "−18%",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+      "stock": 11
+    },
+    {
+      "id": "p13",
+      "name": "Плед Line",
+      "category": "Дом",
+      "price": 6900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85",
+      "stock": 8
+    },
+    {
+      "id": "p14",
+      "name": "Шоппер Canvas",
+      "category": "Аксессуары",
+      "price": 4900,
+      "oldPrice": 6500,
+      "tag": "−25%",
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85",
+      "stock": 14
+    },
+    {
+      "id": "p15",
+      "name": "Очки Frame",
+      "category": "Аксессуары",
+      "price": 6200,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85",
+      "stock": 10
+    },
+    {
+      "id": "p16",
+      "name": "Кроссовки Pace",
+      "category": "Одежда",
+      "price": 13500,
+      "oldPrice": 16900,
+      "tag": "−20%",
+      "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85",
+      "stock": 7
+    },
+    {
+      "id": "p17",
+      "name": "Футболка Base",
+      "category": "Одежда",
+      "price": 4200,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+      "stock": 18
+    },
+    {
+      "id": "p18",
+      "name": "Джинсы Straight",
+      "category": "Одежда",
+      "price": 8900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85",
+      "stock": 12
+    },
+    {
+      "id": "p19",
+      "name": "Камера Instant",
+      "category": "Техника",
+      "price": 26900,
+      "oldPrice": 31900,
+      "tag": "−16%",
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=85",
+      "stock": 4
+    },
+    {
+      "id": "p20",
+      "name": "Мышь Wireless",
+      "category": "Техника",
+      "price": 6900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=900&q=85",
+      "stock": 16
+    },
+    {
+      "id": "p21",
+      "name": "Колонка Mini",
+      "category": "Техника",
+      "price": 9900,
+      "oldPrice": 12900,
+      "tag": "−23%",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85",
+      "stock": 8
+    },
+    {
+      "id": "p22",
+      "name": "Рюкзак City",
+      "category": "Аксессуары",
+      "price": 10900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+      "stock": 6
+    },
+    {
+      "id": "p23",
+      "name": "Кашпо Arc",
+      "category": "Дом",
+      "price": 3300,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1580485978320-cc2bc7dcf569?auto=format&fit=crop&w=900&q=85",
+      "stock": 20
+    },
+    {
+      "id": "p24",
+      "name": "Чехол Air",
+      "category": "Техника",
+      "price": 2900,
+      "tag": "",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+      "stock": 25
+    }
+  ],
+  "staging_catalogVersion": 2
+}
